@@ -4,7 +4,7 @@
 
 ## المشروع إيه
 
-العشبجي بوت تليجرام بيرد على اسم عشبة بمعلومات منظمة من قاعدة بيانات محلية: الاسم العربي، والاسم اللاتيني، والأسماء البديلة، والفصيلة النباتية، والاستخدام التقليدي، والمركبات الأساسية، وتفاصيل كيميائية، وحقل للجرعة، وتحذيرات سلامة، وموانع استخدام، ونتيجة دراسة سريرية مع رابط مصدرها. البحث بيشتغل بالاسم العربي أو اللاتيني أو الاسم البديل أو الفصيلة أو اسم المركب.
+العشبجي بوت تليجرام بيرد على اسم عشبة بمعلومات منظمة من قاعدة بيانات محلية: الاسم العربي، والاسم اللاتيني، والأسماء البديلة، والفصيلة النباتية، والاستخدام التقليدي، والمركبات الأساسية، وتفاصيل كيميائية، وحقل للجرعة، وتحذيرات سلامة، وموانع استخدام، وحقل لنتيجة مذكورة في المدخل، وحقل لرابط مصدر مقترح. البحث بيشتغل بالاسم العربي أو اللاتيني أو الاسم البديل أو الفصيلة أو اسم المركب.
 
 - أوامر البوت: `/start` و`/help` و`/settime` و`/removetime` و`/shutoff`.
 - مسار موافقة: المستخدم لازم يوافق على صفحتي الخصوصية والاستخدام قبل ما يستخدم البوت، والموافقة متخزنة في KV.
@@ -28,6 +28,8 @@
 ## تنبيه
 
 المشروع تعليمي. مش مرجع طبي، ومعلوماته مش نصيحة طبية، ومينفعش يبنى عليها أي قرار صحي. المحتوى اللي جواه متجمع من مصادر عامة وقت التطوير، وممكن يكون ناقص أو قديم أو فيه خطأ. اللي بيقرا الكود أو بيشغله مسؤول عن استخدامه.
+
+كل عشبة معاها رابط PubMed مقترح من صاحب المشروع، والروابط دي محتاجة مراجعة يدوية قبل أي استخدام، والمحتوى مش مرجع طبي.
 
 ## مين كتبه
 
@@ -68,7 +70,7 @@ A bilingual herb-database Telegram bot, built on Cloudflare Workers from a phone
 
 ## What it is
 
-Al-Ashbagi answers a herb name with a structured entry from a local database: Arabic name, Latin name, alternate names, botanical family, traditional use, main compounds, chemical details, a dosage field, safety warnings, contraindications, and a clinical finding with a source link. Search matches the Arabic name, the Latin name, an alternate name, the family, or a compound name.
+Al-Ashbagi answers a herb name with a structured entry from a local database: Arabic name, Latin name, alternate names, botanical family, traditional use, main compounds, chemical details, a dosage field, safety warnings, contraindications, a field for a stated finding, and a field for a suggested source link. Search matches the Arabic name, the Latin name, an alternate name, the family, or a compound name.
 
 - Bot commands: `/start`, `/help`, `/settime`, `/removetime`, `/shutoff`.
 - Consent flow: a user has to accept the privacy and terms pages before using the bot, and the acceptance is stored in KV.
@@ -92,6 +94,8 @@ The project was stopped an hour before launch because its author is not a doctor
 ## Notice
 
 This project is educational. It is not a medical reference, its content is not medical advice, and no health decision should rest on it. The entries were gathered from public sources during development and may be incomplete, outdated, or wrong. Anyone who reads or runs this code is responsible for how they use it.
+
+Each herb carries a suggested PubMed link added by the project's author. Those links need manual review before any use, and the content is not a medical reference.
 
 ## Authorship
 
