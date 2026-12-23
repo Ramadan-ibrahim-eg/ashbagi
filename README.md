@@ -31,6 +31,8 @@
 
 كل عشبة معاها رابط PubMed مقترح من صاحب المشروع، والروابط دي محتاجة مراجعة يدوية قبل أي استخدام، والمحتوى مش مرجع طبي.
 
+المصادر في القاعدة غير مُتحقَّق منها. مراجعة لاحقة لكل رابط وجدت إن أغلبها لا يدعم الادعاء المكتوب. القاعدة مسودة مرجعية غير مكتملة وليست مرجعًا طبيًا.
+
 ## مين كتبه
 
 الكود من إبداع صاحبه. DeepSeek ساعده في التصميم، وGemini في جمع البيانات وتوثيقها.
@@ -96,6 +98,8 @@ The project was stopped an hour before launch because its author is not a doctor
 This project is educational. It is not a medical reference, its content is not medical advice, and no health decision should rest on it. The entries were gathered from public sources during development and may be incomplete, outdated, or wrong. Anyone who reads or runs this code is responsible for how they use it.
 
 Each herb carries a suggested PubMed link added by the project's author. Those links need manual review before any use, and the content is not a medical reference.
+
+The sources in the database are unverified. A later review of every link found that most of them do not support the claim they are attached to. The database is an incomplete reference draft, not a medical reference.
 
 ## Authorship
 
