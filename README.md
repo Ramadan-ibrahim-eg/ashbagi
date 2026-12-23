@@ -35,7 +35,7 @@
 
 ## مين كتبه
 
-الكود من إبداع صاحبه. DeepSeek ساعده في التصميم، وGemini في جمع البيانات وتوثيقها.
+الكود من إبداع صاحبه. DeepSeek ساعده في التصميم، وGemini ساعد في جمع البيانات.
 
 ## الإعداد
 
@@ -103,7 +103,7 @@ The sources in the database are unverified. A later review of every link found t
 
 ## Authorship
 
-The code is its author's own work. DeepSeek helped with the design, and Gemini with gathering and documenting the data.
+The code is its author's own work. DeepSeek helped with the design, and Gemini helped gather the data.
 
 ## Setup
 
